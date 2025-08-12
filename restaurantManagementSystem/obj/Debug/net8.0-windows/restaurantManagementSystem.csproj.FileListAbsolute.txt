@@ -1,0 +1,16 @@
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\bin\Debug\net8.0-windows\restaurantManagementSystem.exe
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\bin\Debug\net8.0-windows\restaurantManagementSystem.deps.json
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\bin\Debug\net8.0-windows\restaurantManagementSystem.runtimeconfig.json
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\bin\Debug\net8.0-windows\restaurantManagementSystem.dll
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\bin\Debug\net8.0-windows\restaurantManagementSystem.pdb
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.csproj.GenerateResource.cache
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.AssemblyInfoInputs.cache
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.AssemblyInfo.cs
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.csproj.CoreCompileInputs.cache
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.dll
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\refint\restaurantManagementSystem.dll
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.pdb
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.genruntimeconfig.cache
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\ref\restaurantManagementSystem.dll
+F:\CSE_UNDERGRAD\restaurantManagementSystem\restaurantManagementSystem\obj\Debug\net8.0-windows\restaurantManagementSystem.MainForm.resources
