@@ -30,6 +30,7 @@ namespace restaurantManagementSystem.Forms
             scneContainer.Name = "scneContainer";
             scneContainer.Size = new Size(1361, 643);
             scneContainer.TabIndex = 0;
+            scneContainer.Paint += scneContainer_Paint;
             // 
             // MainForm
             // 

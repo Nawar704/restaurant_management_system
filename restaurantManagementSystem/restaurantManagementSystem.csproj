@@ -9,8 +9,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Forms\MinForms\**" />
+    <EmbeddedResource Remove="Forms\MinForms\**" />
+    <None Remove="Forms\MinForms\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="Controls\" />
-    <Folder Include="Forms\MinForms\" />
     <Folder Include="ViewModels\" />
   </ItemGroup>
 

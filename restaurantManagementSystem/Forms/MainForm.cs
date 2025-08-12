@@ -49,5 +49,10 @@ namespace restaurantManagementSystem.Forms
             scene.Dock = DockStyle.Fill;
             scneContainer.Controls.Add(scene);
         }
+
+        private void scneContainer_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
