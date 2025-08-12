@@ -1,3 +1,4 @@
+using restaurantManagementSystem.Forms;
 namespace restaurantManagementSystem
 {
     internal static class Program
