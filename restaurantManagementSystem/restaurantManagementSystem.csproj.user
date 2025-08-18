@@ -10,7 +10,7 @@
     <Compile Update="Scenes\BaseScene.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Update="Scenes\LoginScene.cs">
+    <Compile Update="Scenes\loginscene\LoginScene.cs">
       <SubType>UserControl</SubType>
     </Compile>
   </ItemGroup>

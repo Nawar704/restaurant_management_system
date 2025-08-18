@@ -1,41 +1,46 @@
-﻿using Microsoft.VisualBasic.ApplicationServices;
-using restaurantManagementSystem.Models;
-using System.Drawing;
+﻿using restaurantManagementSystem.Models;
+using System;
 using System.Windows.Forms;
 
 namespace restaurantManagementSystem.Scenes
 {
-    public class AdminDashboardScene : BaseScene
+    public partial class AdminDashboardScene : UserControl
     {
-        private readonly SystemUser _currentUser;
+        private SystemUser? _currentUser;
 
-        public AdminDashboardScene(SystemUser currentUser)
+        // Designer-friendly ctor
+        public AdminDashboardScene()
         {
-            _currentUser = currentUser;
-            BuildUi();
+            InitializeComponent();
         }
 
-        private void BuildUi()
+        // Optional runtime convenience ctor
+        public AdminDashboardScene(SystemUser currentUser) : this()
         {
-            Dock = DockStyle.Fill;
-            BackColor = Color.WhiteSmoke;
+            SetUser(currentUser);
+        }
 
-            Controls.Add(new Label
-            {
-                Text = $"Welcome, {_currentUser.DisplayName} 👋",
-                AutoSize = true,
-                Font = new Font("Segoe UI", 18, FontStyle.Bold),
-                Location = new Point(30, 30)
-            });
+        public void SetUser(SystemUser user)
+        {
+            _currentUser = user;
+            UpdateWelcome();
+        }
 
-            // Add more admin widgets here (Orders, Tables, Billing, Reports...)
-            Controls.Add(new Label
-            {
-                Text = "Admin Dashboard (Stage 2)",
-                AutoSize = true,
-                Font = new Font("Segoe UI", 12, FontStyle.Regular),
-                Location = new Point(30, 70)
-            });
+        private void AdminDashboardScene_Load(object? sender, EventArgs e)
+        {
+            // Keep light for designer safety
+            UpdateWelcome();
+        }
+
+        private void UpdateWelcome()
+        {
+            var name = _currentUser?.DisplayName ?? "Admin";
+            lblWelcome.Text = $"Welcome, {name} 👋";
+        }
+
+        private void lblWelcome_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
